@@ -8,7 +8,6 @@ import {
     Navbar,
     Skills,
 } from "@/components/sections";
-import { CursorManager } from "@/components/ui/cursor-manager";
 
 export default function Page() {
     return (
@@ -24,7 +23,6 @@ export default function Page() {
                 <Footer />
             </main>
 
-            <CursorManager />
         </>
     );
 }

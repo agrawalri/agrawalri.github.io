@@ -9,7 +9,11 @@ import { SocialRow } from "@/components/sections/header";
 
 export function About({ data }: { data: IExperienceData[] }) {
     const handleChange = (url: string) => {
-        window.open(url, "_blank");
+        if (url.startsWith("mailto:")) {
+            window.location.href = url;
+        } else {
+            window.open(url, "_blank");
+        }
     };
 
     return (

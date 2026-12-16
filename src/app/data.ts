@@ -56,7 +56,7 @@ export const DATA = {
         GITHUB: "https://github.com/agrawalri",
         LINKEDIN: "https://www.linkedin.com/in/agrawalri/",
         YOUTUBE: "", // add a channel link here to show the YouTube icon; leave "" to hide it
-        INTRO: "I'm a mechanical engineer who loves building things that help people move. At Northwestern's Prosthetics-Orthotics Center, I design adjustable-stiffness ankle-foot orthoses, taking them from FEA all the way to machined prototypes, Instron testing, and gait studies with real users. I care about the whole loop: modeling something, making it with my own hands, and then seeing whether it actually works for the person using it.",
+        INTRO: "I'm Riya, a mechanical engineer who loves designing products that help people move and live better. I work across the whole design cycle, from CAD and finite element analysis to prototyping, fabrication, and testing, and my favorite part is when a design leaves the screen and becomes something a person can actually use. I'm especially drawn to medical devices and assistive technology, where thoughtful engineering makes a real difference in someone's day.",
         EXPERTISE:
             "My work spans CAD and design for manufacturing, finite element analysis in Abaqus and Ansys, machining and mechanical testing, and embedded hardware with microcontrollers. Outside the lab, I've spent a lot of time mentoring other engineering students and building community through Women in Mechanical Science and Engineering and SWE.",
     },
@@ -227,7 +227,7 @@ export const DATA = {
                 "At the Northwestern University Prosthetics-Orthotics Center, I lead the design, analysis, and prototyping of customizable passive dynamic ankle-foot orthotic (PDAFO) struts. The goal is a strut whose rotational stiffness can be tuned to the user, covering a wider range than commercial options. I verify each design with FEA in Abaqus under physiological loading, machine aluminum and steel prototypes on the mill and lathe, and test them on an Instron system, correlating measured stiffness with FEA predictions and published targets. Finally, I evaluate the struts with human subject gait analysis in a simulated walking environment and compare the results with normative gait data.",
             ],
             TECH_STACK: ["Orthotics", "Biomechanics", "Abaqus", "FEA", "CNC Machining", "Instron", "Gait Analysis"],
-            IMAGE: "/media/projects/pdafo/afo-wear.jpg",
+            IMAGE: "/media/projects/pdafo/afo-wear.jpeg",
         },
         "Haptic Paddle & Embedded Mechatronics": {
             SLUG: "haptic-paddle",
@@ -238,7 +238,7 @@ export const DATA = {
                 "Built for ME 433 (Advanced Mechatronics) at Northwestern, this motorized haptic paddle integrates an RC servo, a DRV8833 H-bridge motor driver, a load cell, and an AS5600 magnetic encoder to deliver programmable force feedback. I programmed Raspberry Pi Pico and STM32 microcontrollers in C and CircuitPython, handling sensor interfacing, I²C/SPI communication, PWM motor actuation, and current sensing for real-time control. I also wrote Python graphics to visualize paddle position and force, and designed force–displacement profiles that simulate bumps, detents, and toggle switches.",
             ],
             TECH_STACK: ["Embedded Systems", "STM32", "Raspberry Pi Pico", "C", "CircuitPython", "Haptics", "I2C/SPI"],
-            IMAGE: "/media/projects/haptic-paddle/haptic-paddle-print.jpg",
+            IMAGE: "/media/projects/haptic-paddle/haptic-paddle-print.jpeg",
         },
         "Expanding Heart Conduit": {
             SLUG: "heart-conduit",

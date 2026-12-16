@@ -4,7 +4,6 @@ import React from "react";
 
 import { DATA } from "@/app/data";
 import { Contact, Footer, Navbar, Skills } from "@/components/sections";
-import { CursorManager } from "@/components/ui/cursor-manager";
 import { About } from "@/components/sections/about";
 
 export default function Page() {
@@ -43,7 +42,6 @@ export default function Page() {
                 <Footer />
             </main>
 
-            <CursorManager />
         </>
     );
 }

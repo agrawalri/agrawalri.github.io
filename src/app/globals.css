@@ -209,3 +209,22 @@ li {
 ::view-transition-new(root) {
     z-index: 2147483646;
 }
+
+/* Custom mouse cursor (public/cursor.png and public/cursor-2x.png).
+   The two numbers after the image are the "click point": 14px across, 1px down = top middle of the mouse.
+   Text boxes keep the normal text cursor. To go back to the normal arrow, delete this block. */
+html,
+body,
+*,
+*::before,
+*::after {
+    cursor: url("/cursor.png") 14 1, auto !important;
+    cursor: -webkit-image-set(url("/cursor.png") 1x, url("/cursor-2x.png") 2x) 14 1, auto !important;
+    cursor: image-set(url("/cursor.png") 1x, url("/cursor-2x.png") 2x) 14 1, auto !important;
+}
+
+input,
+textarea,
+[contenteditable="true"] {
+    cursor: text !important;
+}

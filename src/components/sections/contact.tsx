@@ -6,7 +6,11 @@ import { MovingElement } from "@/components/navbar";
 
 export function Contact({ data }: { data: Record<string, string> }) {
     const handleChange = (url: string) => {
-        window.open(url, "_blank");
+        if (url.startsWith("mailto:")) {
+            window.location.href = url;
+        } else {
+            window.open(url, "_blank");
+        }
     };
 
     return (

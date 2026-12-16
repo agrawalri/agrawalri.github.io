@@ -8,7 +8,6 @@ import type { IProjectData } from "@/app/data";
 import { DATA } from "@/app/data";
 import { Contact, Footer, Navbar } from "@/components/sections";
 import { ProjectCard } from "@/components/sections/project-card";
-import { CursorManager } from "@/components/ui/cursor-manager";
 
 export default function Page() {
     const projectsData: Record<string, IProjectData> = DATA.PROJECTS;
@@ -57,7 +56,7 @@ export default function Page() {
                                     My Projects.
                                 </h1>
                                 <div className="mt-1 text-primary/90 text-sm font-normal">
-                                    Biomechanics | Medical Devices | Product Design | Mechatronics
+                                    Medical Devices | Product Design | Mechatronics
                                 </div>
                             </div>
                         </div>
@@ -117,7 +116,6 @@ export default function Page() {
                 <Footer />
             </div>
 
-            <CursorManager />
         </>
     );
 }

@@ -12,7 +12,11 @@ interface ProjectHeaderProps {
 
 export function ProjectHeader({ projectName, project }: ProjectHeaderProps) {
     const handleExternalLink = (url: string) => {
-        window.open(url, "_blank");
+        if (url.startsWith("mailto:")) {
+            window.location.href = url;
+        } else {
+            window.open(url, "_blank");
+        }
     };
 
     const techString = project.TECH_STACK.join(" | ");

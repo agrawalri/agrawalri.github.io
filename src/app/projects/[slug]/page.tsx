@@ -7,7 +7,6 @@ import { notFound } from "next/navigation";
 import { readFileSync, existsSync } from "fs";
 import path from "path";
 import React from "react";
-import { CursorManager } from "@/components/ui/cursor-manager";
 
 const sizeMap: Record<string, string> = {
     sm:   "max-w-sm",
@@ -310,7 +309,6 @@ export default async function ProjectDetail({
                 <Footer />
             </main>
 
-            <CursorManager />
         </>
     );
 }
