@@ -23,8 +23,8 @@ export default function Page() {
                                 {DATA.HEADER.NAME}
                             </h1>
                             <div className="flex flex-col gap-0 font-normal text-primary/90 text-base">
-                                <p>{DATA.HEADER.LOCATION}</p>
                                 <p>{DATA.HEADER.HEADLINE}</p>
+                                <p>{DATA.HEADER.HEADLINE_2}</p>
                             </div>
                         </div>
                     </div>

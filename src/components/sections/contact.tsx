@@ -1,16 +1,14 @@
 "use client";
 
+import { openLink } from "@/lib/open-link";
+
 import { FileText, Github, Linkedin, Mail, Youtube } from "lucide-react";
 
 import { MovingElement } from "@/components/navbar";
 
 export function Contact({ data }: { data: Record<string, string> }) {
     const handleChange = (url: string) => {
-        if (url.startsWith("mailto:")) {
-            window.location.href = url;
-        } else {
-            window.open(url, "_blank");
-        }
+        openLink(url);
     };
 
     return (
@@ -72,8 +70,8 @@ export function Contact({ data }: { data: Record<string, string> }) {
                         Open to research, internship, and full-time roles in
                         biomechanics and medical devices
                     </p>
-                    <p className="mt-2 text-gray-500 text-xs">
-                        Based in {data.LOCATION}
+                    <p className="mt-2 text-gray-500 text-xs select-all">
+                        {data.EMAIL.replace("mailto:", "")}
                     </p>
                 </div>
             </div>

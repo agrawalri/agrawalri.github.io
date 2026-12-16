@@ -48,15 +48,15 @@ export const GITHUB_USERNAME = "agrawalri";
 export const DATA = {
     HEADER: {
         NAME: "Riya Agrawal",
-        LOCATION: "Chicago, IL",
-        HEADLINE:
-            "M.S. Mechanical Engineering @ Northwestern University | Biomechanics & Medical Devices",
+        LOCATION: "",
+        HEADLINE: "M.S. Mechanical Engineering @ Northwestern University",
+        HEADLINE_2: "B.S. Mechanical Engineering @ University of Illinois Urbana-Champaign",
         RESUME: "/Riya_Agrawal_Resume.pdf", // replace the file in /public with your latest PDF
         EMAIL: "mailto:riagrawalj@gmail.com",
         GITHUB: "https://github.com/agrawalri",
         LINKEDIN: "https://www.linkedin.com/in/agrawalri/",
         YOUTUBE: "", // add a channel link here to show the YouTube icon; leave "" to hide it
-        INTRO: "I'm Riya, a mechanical engineer who loves designing products that help people move and live better. I work across the whole design cycle, from CAD and finite element analysis to prototyping, fabrication, and testing, and my favorite part is when a design leaves the screen and becomes something a person can actually use. I'm especially drawn to medical devices and assistive technology, where thoughtful engineering makes a real difference in someone's day.",
+        INTRO: "I'm Riya, a mechanical engineer who loves taking an idea from first sketch to finished part. I work across the whole design cycle, from CAD and finite element analysis to prototyping, fabrication, and testing, and I'm happiest when a design leaves the screen and becomes something real I can hold. Much of my work sits where mechanical engineering meets the human body: using biomechanical inputs to design and build medical devices that are both well engineered and genuinely useful.",
         EXPERTISE:
             "My work spans CAD and design for manufacturing, finite element analysis in Abaqus and Ansys, machining and mechanical testing, and embedded hardware with microcontrollers. Outside the lab, I've spent a lot of time mentoring other engineering students and building community through Women in Mechanical Science and Engineering and SWE.",
     },
@@ -97,7 +97,7 @@ export const DATA = {
             POSITION: "Research Assistant",
             ORG: "Northwestern University Prosthetics-Orthotics Center",
             LOCATION: "Chicago, IL",
-            DURATION: "Jul 2025 – Present",
+            DURATION: "Jul 2025 – Dec 2026",
             DESCRIPTION: [
                 "Led the design, analysis, and prototyping of customizable passive dynamic ankle-foot orthotic struts, developing adjustable-stiffness designs that exceeded the range of motion of commercial struts.",
                 "Performed design verification through FEA in Abaqus, evaluating deformation under stress and physiological loading to validate structural performance before prototype manufacturing.",
@@ -220,7 +220,7 @@ export const DATA = {
     PROJECTS: {
         "Adjustable-Stiffness Ankle-Foot Orthosis Struts": {
             SLUG: "pdafo",
-            DATE: "Jul 2025 – Present",
+            DATE: "Jul 2025 – Dec 2026",
             SUMMARY:
                 "Customizable passive dynamic AFO struts with adjustable stiffness that exceed the range of motion of commercial struts.",
             DESCRIPTION: [
@@ -304,6 +304,17 @@ export const DATA = {
             ],
             TECH_STACK: ["Mechanisms", "Scotch Yoke", "CAD"],
             IMAGE: "/media/projects/food-slicer/cover.jpg",
+        },
+        "Barbie Claw Machine — Women in STEM": {
+            SLUG: "barbie-claw",
+            DATE: "Aug 2023 – May 2024",
+            SUMMARY:
+                "A Barbie-themed hydraulic claw machine built with Women in MechSE as a hands-on Women in STEM exhibit for Engineering Open House.",
+            DESCRIPTION: [
+                "With Women in Mechanical Science and Engineering (WiM) at UIUC, I helped build a Barbie-themed hydraulic claw machine as a hands-on Women in STEM exhibit for the university's Engineering Open House. Visitors steer the claw with syringe-driven hydraulics. I fabricated the syringe mount that drives the claw, using 3D printing and woodworking.",
+            ],
+            TECH_STACK: ["Hydraulics", "3D Printing", "Woodworking", "STEM Outreach"],
+            IMAGE: "/media/projects/barbie-claw/cover.jpg",
         },
         "3-DOF Hydraulic Arm (ASME)": {
             SLUG: "hydraulic-arm",

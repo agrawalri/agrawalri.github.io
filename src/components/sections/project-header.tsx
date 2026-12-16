@@ -1,5 +1,7 @@
 "use client";
 
+import { openLink } from "@/lib/open-link";
+
 import { Youtube, ChevronLeft } from "lucide-react";
 import { MovingElement } from "@/components/navbar";
 import Link from "next/link";
@@ -12,11 +14,7 @@ interface ProjectHeaderProps {
 
 export function ProjectHeader({ projectName, project }: ProjectHeaderProps) {
     const handleExternalLink = (url: string) => {
-        if (url.startsWith("mailto:")) {
-            window.location.href = url;
-        } else {
-            window.open(url, "_blank");
-        }
+        openLink(url);
     };
 
     const techString = project.TECH_STACK.join(" | ");

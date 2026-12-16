@@ -1,16 +1,14 @@
 "use client";
 
+import { openLink } from "@/lib/open-link";
+
 import { Github, Linkedin, Youtube, Mail } from "lucide-react";
 
 import { MovingElement } from "@/components/navbar";
 
 export function Header({ data }: { data: Record<string, string> }) {
     const handleChange = (url: string) => {
-        if (url.startsWith("mailto:")) {
-            window.location.href = url;
-        } else {
-            window.open(url, "_blank");
-        }
+        openLink(url);
     };
 
     return (
@@ -25,8 +23,8 @@ export function Header({ data }: { data: Record<string, string> }) {
                         {data.NAME}
                     </h1>
                     <h2 className="flex flex-col gap-0 font-normal text-primary/90 text-base">
-                        <p>{data.LOCATION}</p>
                         <p>{data.HEADLINE}</p>
+                        {data.HEADLINE_2 && <p>{data.HEADLINE_2}</p>}
                     </h2>
                 </div>
 

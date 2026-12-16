@@ -1,5 +1,7 @@
 "use client";
 
+import { openLink } from "@/lib/open-link";
+
 import { ArrowUpRight, ChevronLeft, ChevronRight } from "lucide-react";
 import React, { useState, useEffect } from "react";
 import Image from "next/image";
@@ -9,11 +11,7 @@ import { SocialRow } from "@/components/sections/header";
 
 export function About({ data }: { data: IExperienceData[] }) {
     const handleChange = (url: string) => {
-        if (url.startsWith("mailto:")) {
-            window.location.href = url;
-        } else {
-            window.open(url, "_blank");
-        }
+        openLink(url);
     };
 
     return (

@@ -151,7 +151,7 @@ export default async function Image() {
                         <div style={{ color: "rgba(255,255,255,0.3)", fontSize: "12px", display: "flex" }}>hi there 👋, I&apos;m</div>
                         <div style={{ color: "#ffffff", fontSize: "28px", fontWeight: "700", letterSpacing: "-0.01em", display: "flex" }}>Riya Agrawal</div>
                         <div style={{ color: "rgba(255,255,255,0.4)", fontSize: "13px", display: "flex", flexDirection: "column", gap: "2px" }}>
-                            <span>Chicago, IL</span>
+                            <span>B.S. Mechanical Engineering @ UIUC</span>
                             <span>M.S. Mechanical Engineering @ Northwestern University</span>
                         </div>
                         <div style={{ display: "flex", gap: "8px", marginTop: "6px" }}>
