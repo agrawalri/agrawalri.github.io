@@ -293,7 +293,7 @@ export const DATA = {
                 "I designed and manufactured the forward gear train of a transmission model for controlled speed and torque output. The design achieved a 2:1 forward gear ratio, a target speed of 0.5 ft/s, and an output speed of 28.65 RPM, and I optimized it to lift the load in 12 seconds and lower it in 14 seconds. I also assembled all parts onto the base, mapping out key locations.",
             ],
             TECH_STACK: ["Machine Design", "Gears", "Manufacturing"],
-            IMAGE: "/media/projects/gear-transmission/cover.jpg",
+            IMAGE: "/media/projects/gear-transmission/gear1.jpeg",
         },
         "Automatic Food Slicer": {
             SLUG: "food-slicer",
@@ -314,7 +314,7 @@ export const DATA = {
                 "With Women in Mechanical Science and Engineering (WiM) at UIUC, I helped build a Barbie-themed hydraulic claw machine as a hands-on Women in STEM exhibit for the university's Engineering Open House. Visitors steer the claw with syringe-driven hydraulics. I fabricated the syringe mount that drives the claw, using 3D printing and woodworking.",
             ],
             TECH_STACK: ["Hydraulics", "3D Printing", "Woodworking", "STEM Outreach"],
-            IMAGE: "/media/projects/barbie-claw/cover.jpg",
+            IMAGE: "/media/projects/barbie-claw/wim-claw.jpeg",
         },
         "3-DOF Hydraulic Arm (ASME)": {
             SLUG: "hydraulic-arm",
@@ -324,7 +324,7 @@ export const DATA = {
                 "With the ASME Special Projects Committee, I modeled the gripper of a three-degree-of-freedom, syringe-based hydraulic arm in Fusion 360 and assembled the working arm from 3D-printed parts and off-the-shelf components.",
             ],
             TECH_STACK: ["Hydraulics", "Fusion 360", "3D Printing"],
-            IMAGE: "/media/projects/hydraulic-arm/cover.jpg",
+            IMAGE: "/media/projects/hydraulic-arm/asme.jpeg",
         },
         "Rube Goldberg Machine": {
             SLUG: "rube-goldberg",
@@ -334,7 +334,7 @@ export const DATA = {
                 "I designed and built the spring-loaded mechanism for a 10-step Rube Goldberg machine whose final step activates a button light.",
             ],
             TECH_STACK: ["Mechanisms", "Prototyping"],
-            IMAGE: "/media/projects/rube-goldberg/cover.jpg",
+            IMAGE: "/media/projects/rube-goldberg/rube.jpeg",
         },
     } as Record<string, IProjectData>,
 
