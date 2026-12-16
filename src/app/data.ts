@@ -49,7 +49,7 @@ export const DATA = {
     HEADER: {
         NAME: "Riya Agrawal",
         LOCATION: "",
-        HEADLINE: "M.S. Mechanical Engineering @ Northwestern University",
+        HEADLINE: "M.S. Mechanical Engineering, Concentration in Biosystems @ Northwestern University",
         HEADLINE_2: "B.S. Mechanical Engineering @ University of Illinois Urbana-Champaign",
         RESUME: "/Riya_Agrawal_Resume.pdf", // replace the file in /public with your latest PDF
         EMAIL: "mailto:riagrawalj@gmail.com",
@@ -262,28 +262,6 @@ export const DATA = {
             TECH_STACK: ["Assistive Technology", "Adaptive Design", "Rapid Prototyping"],
             IMAGE: "/media/projects/gobabygo/gbg.png",
         },
-        "MoneyTip — Google Hardware Product Sprint": {
-            SLUG: "moneytip",
-            DATE: "May – Aug 2022",
-            SUMMARY:
-                "A button-activated device that shares money-saving tips, designed for injection molding during Google's HPS program.",
-            DESCRIPTION: [
-                "During Google's Hardware Product Sprint, I conceptualized and engineered MoneyTip, a device that gives you a new money-saving tip with each button click. I designed the plastic enclosure in Fusion 360 to fit Google's AIY Voice Kit and a Raspberry Pi, incorporating injection-molding specifications for manufacturability. I then ran fit-check assemblies with 3D-printed enclosures and tolerance analysis, refining dimensions and gaps with feedback from Google engineers.",
-            ],
-            TECH_STACK: ["Product Design", "Fusion 360", "Injection Molding", "DFM", "3D Printing", "Raspberry Pi"],
-            IMAGE: "/media/projects/moneytip/cover.jpg",
-        },
-        "Baja SAE — Carbon Fiber Seat & Steering Wheel": {
-            SLUG: "baja",
-            DATE: "Aug 2023 – May 2025",
-            SUMMARY:
-                "Carbon fiber seat layup and a custom steering wheel for Offroad Illini's Baja car (Chassis Subteam).",
-            DESCRIPTION: [
-                "As a member of the Offroad Illini Chassis Subteam, I executed carbon fiber layup for the car's seat, improving its structural integrity and durability, and designed and manufactured the car's steering wheel.",
-            ],
-            TECH_STACK: ["Composites", "Carbon Fiber", "Manufacturing", "CAD"],
-            IMAGE: "/media/projects/baja/cover.jpg",
-        },
         "Gear Transmission Model": {
             SLUG: "gear-transmission",
             DATE: "Aug – Dec 2024",
@@ -294,16 +272,6 @@ export const DATA = {
             ],
             TECH_STACK: ["Machine Design", "Gears", "Manufacturing"],
             IMAGE: "/media/projects/gear-transmission/gear1.jpeg",
-        },
-        "Automatic Food Slicer": {
-            SLUG: "food-slicer",
-            DATE: "Jan – May 2024",
-            SUMMARY: "Food-moving mechanism built on a scotch yoke for an automatic slicer.",
-            DESCRIPTION: [
-                "I engineered the food-moving mechanism of an automatic food slicer using a scotch yoke, making sure it worked with the rest of the slicer's components.",
-            ],
-            TECH_STACK: ["Mechanisms", "Scotch Yoke", "CAD"],
-            IMAGE: "/media/projects/food-slicer/cover.jpg",
         },
         "Barbie Claw Machine — Women in STEM": {
             SLUG: "barbie-claw",
@@ -335,6 +303,38 @@ export const DATA = {
             ],
             TECH_STACK: ["Mechanisms", "Prototyping"],
             IMAGE: "/media/projects/rube-goldberg/rube.jpeg",
+        },
+        "MoneyTip — Google Hardware Product Sprint": {
+            SLUG: "moneytip",
+            DATE: "May – Aug 2022",
+            SUMMARY:
+                "A button-activated device that shares money-saving tips, designed for injection molding during Google's HPS program.",
+            DESCRIPTION: [
+                "During Google's Hardware Product Sprint, I conceptualized and engineered MoneyTip, a device that gives you a new money-saving tip with each button click. I designed the plastic enclosure in Fusion 360 to fit Google's AIY Voice Kit and a Raspberry Pi, incorporating injection-molding specifications for manufacturability. I then ran fit-check assemblies with 3D-printed enclosures and tolerance analysis, refining dimensions and gaps with feedback from Google engineers.",
+            ],
+            TECH_STACK: ["Product Design", "Fusion 360", "Injection Molding", "DFM", "3D Printing", "Raspberry Pi"],
+            IMAGE: "/media/projects/moneytip/cover.jpg",
+        },
+        "Baja SAE — Carbon Fiber Seat & Steering Wheel": {
+            SLUG: "baja",
+            DATE: "Aug 2023 – May 2025",
+            SUMMARY:
+                "Carbon fiber seat layup and a custom steering wheel for Offroad Illini's Baja car (Chassis Subteam).",
+            DESCRIPTION: [
+                "As a member of the Offroad Illini Chassis Subteam, I executed carbon fiber layup for the car's seat, improving its structural integrity and durability, and designed and manufactured the car's steering wheel.",
+            ],
+            TECH_STACK: ["Composites", "Carbon Fiber", "Manufacturing", "CAD"],
+            IMAGE: "/media/projects/baja/cover.jpg",
+        },
+        "Automatic Food Slicer": {
+            SLUG: "food-slicer",
+            DATE: "Jan – May 2024",
+            SUMMARY: "Food-moving mechanism built on a scotch yoke for an automatic slicer.",
+            DESCRIPTION: [
+                "I engineered the food-moving mechanism of an automatic food slicer using a scotch yoke, making sure it worked with the rest of the slicer's components.",
+            ],
+            TECH_STACK: ["Mechanisms", "Scotch Yoke", "CAD"],
+            IMAGE: "/media/projects/food-slicer/cover.jpg",
         },
     } as Record<string, IProjectData>,
 

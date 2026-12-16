@@ -17,10 +17,10 @@ export function Contact({ data }: { data: Record<string, string> }) {
                 <div className="space-y-4">
                     <h2 className="font-bold text-3xl">Let&apos;s connect.</h2>
                     <p className="mx-auto max-w-2xl text-muted-foreground text-base">
-                        I&apos;m always happy to talk about biomechanics, medical
-                        devices, or anything I&apos;ve built here. If you have a
-                        project, a role, or just a question, I&apos;d love to
-                        hear from you.
+                        I&apos;m always happy to talk about design, fabrication,
+                        or anything I&apos;ve built here. If you have a project,
+                        a role, or just a question, I&apos;d love to hear from
+                        you.
                     </p>
                 </div>
 
@@ -67,8 +67,7 @@ export function Contact({ data }: { data: Record<string, string> }) {
 
                 <div className="cursor-target">
                     <p className="text-gray-400 text-sm">
-                        Open to research, internship, and full-time roles in
-                        biomechanics and medical devices
+                        Open to full-time engineering and research roles
                     </p>
                     <p className="mt-2 text-gray-500 text-xs select-all">
                         {data.EMAIL.replace("mailto:", "")}
