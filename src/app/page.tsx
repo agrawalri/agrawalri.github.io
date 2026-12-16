@@ -3,7 +3,6 @@ import {
     Contact,
     Projects,
     Footer,
-    GitHubContributions,
     Header,
     Navbar,
     Skills,
@@ -18,7 +17,6 @@ export default function Page() {
                 <Header data={DATA.HEADER} />
                 <Projects data={DATA.PROJECTS} />
                 <Skills data={DATA.SKILLS} />
-                <GitHubContributions />
                 <Contact data={DATA.HEADER} />
                 <Footer />
             </main>
