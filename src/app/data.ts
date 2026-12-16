@@ -227,7 +227,7 @@ export const DATA = {
                 "At the Northwestern University Prosthetics-Orthotics Center, I lead the design, analysis, and prototyping of customizable passive dynamic ankle-foot orthotic (PDAFO) struts. The goal is a strut whose rotational stiffness can be tuned to the user, covering a wider range than commercial options. I verify each design with FEA in Abaqus under physiological loading, machine aluminum and steel prototypes on the mill and lathe, and test them on an Instron system, correlating measured stiffness with FEA predictions and published targets. Finally, I evaluate the struts with human subject gait analysis in a simulated walking environment and compare the results with normative gait data.",
             ],
             TECH_STACK: ["Orthotics", "Biomechanics", "Abaqus", "FEA", "CNC Machining", "Instron", "Gait Analysis"],
-            IMAGE: "/media/projects/pdafo/cover.jpg",
+            IMAGE: "/media/projects/pdafo/afo-wear.jpg",
         },
         "Haptic Paddle & Embedded Mechatronics": {
             SLUG: "haptic-paddle",
@@ -238,7 +238,7 @@ export const DATA = {
                 "Built for ME 433 (Advanced Mechatronics) at Northwestern, this motorized haptic paddle integrates an RC servo, a DRV8833 H-bridge motor driver, a load cell, and an AS5600 magnetic encoder to deliver programmable force feedback. I programmed Raspberry Pi Pico and STM32 microcontrollers in C and CircuitPython, handling sensor interfacing, I²C/SPI communication, PWM motor actuation, and current sensing for real-time control. I also wrote Python graphics to visualize paddle position and force, and designed force–displacement profiles that simulate bumps, detents, and toggle switches.",
             ],
             TECH_STACK: ["Embedded Systems", "STM32", "Raspberry Pi Pico", "C", "CircuitPython", "Haptics", "I2C/SPI"],
-            IMAGE: "/media/projects/haptic-paddle/cover.jpg",
+            IMAGE: "/media/projects/haptic-paddle/haptic-paddle-print.jpg",
         },
         "Expanding Heart Conduit": {
             SLUG: "heart-conduit",
@@ -249,7 +249,7 @@ export const DATA = {
                 "For my senior design project at UIUC, our team designed a balloon-expandable, bidirectionally growing right ventricle–pulmonary artery (RV–PA) conduit for children with congenital heart disease. Today's conduits don't grow with the patient, which leads to repeat surgeries. I modeled and optimized expanding stent geometries in Abaqus, evaluating structural performance under cardiac loading, and assessed candidate biomaterials for fatigue resistance, elastic recovery, manufacturability, and biocompatibility.",
             ],
             TECH_STACK: ["Medical Devices", "Abaqus", "FEA", "Biomaterials", "Pediatric Cardiology"],
-            IMAGE: "/media/projects/heart-conduit/cover.jpg",
+            IMAGE: "/media/projects/heart-conduit/conduit-prototype.png",
         },
         "GoBabyGo Adaptive Ride-On Vehicles": {
             SLUG: "gobabygo",
@@ -260,7 +260,7 @@ export const DATA = {
                 "As a GoBabyGo volunteer with Shirley Ryan AbilityLab, I helped engineer custom adaptive ride-on vehicles for young children with mobility limitations. We added seating, restraint, and support systems tailored to each child, creating functional, low-cost mobility devices, and personalized each car's look to the child's interests so it felt like theirs.",
             ],
             TECH_STACK: ["Assistive Technology", "Adaptive Design", "Rapid Prototyping"],
-            IMAGE: "/media/projects/gobabygo/cover.jpg",
+            IMAGE: "/media/projects/gobabygo/gbg.png",
         },
         "MoneyTip — Google Hardware Product Sprint": {
             SLUG: "moneytip",
