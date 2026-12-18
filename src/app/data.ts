@@ -334,7 +334,7 @@ export const DATA = {
                 "I engineered the food-moving mechanism of an automatic food slicer using a scotch yoke, making sure it worked with the rest of the slicer's components.",
             ],
             TECH_STACK: ["Mechanisms", "Scotch Yoke", "CAD"],
-            IMAGE: "/media/projects/food-slicer/cover.jpg",
+            IMAGE: "/media/projects/food-slicer/rack-pinion.jpg",
         },
     } as Record<string, IProjectData>,
 
