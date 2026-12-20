@@ -262,6 +262,17 @@ export const DATA = {
             TECH_STACK: ["Assistive Technology", "Adaptive Design", "Rapid Prototyping"],
             IMAGE: "/media/projects/gobabygo/gbg.png",
         },
+        "Predicting Concrete Strength with Regression": {
+            SLUG: "concrete-regression",
+            DATE: "Fall 2026",
+            SUMMARY:
+                "Regression models built from scratch in NumPy that predict concrete compressive strength from mix design and curing age (test R² 0.81).",
+            DESCRIPTION: [
+                "For Northwestern's EE 475 (Machine Learning), Allison Fleming and I predicted the compressive strength of concrete from its mix design and curing age, using 1,030 lab mixes from the UCI Machine Learning Repository. We wrote linear and polynomial regression with gradient descent from scratch in NumPy, matched scikit-learn's results, and used L2 (Ridge) regularization and 5-fold cross-validation to choose the final model. Polynomial features cut test error by 24%, and the best model (degree 3 + Ridge) reached a test R² of 0.81.",
+            ],
+            TECH_STACK: ["Python", "NumPy", "scikit-learn", "Machine Learning", "Regression", "Gradient Descent", "Cross-Validation"],
+            IMAGE: "/media/projects/concrete-regression/cover.png",
+        },
         "Gear Transmission Model": {
             SLUG: "gear-transmission",
             DATE: "Aug – Dec 2024",

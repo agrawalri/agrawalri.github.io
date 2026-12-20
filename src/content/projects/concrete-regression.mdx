@@ -1,0 +1,45 @@
+## The question
+
+Concrete's compressive strength depends on what goes into the mix (cement, water, slag, fly ash, aggregates, superplasticizer) and how long it cures. We asked two questions:
+
+- **Does polynomial regression beat linear regression?** In other words, are these effects nonlinear?
+- **Does L2 (Ridge) regularization improve the nonlinear model?**
+
+We used the Concrete Compressive Strength dataset from the UCI Machine Learning Repository: **1,030 lab mixes**, eight input features and one output, strength in MPa.
+
+---
+
+## Built from scratch
+
+We wrote the models ourselves in NumPy, using a mean-squared-error loss with a Ridge penalty and plain gradient descent, then checked them against scikit-learn. Our test errors matched scikit-learn's to three decimal places for every model.
+
+Adding a small Ridge penalty also made training far faster: the degree-2 model converged in about **5,000 iterations instead of 50,000**.
+
+<Diagram src="/media/projects/concrete-regression/cost-history.png" caption="Gradient descent cost history for the linear, polynomial, and polynomial + Ridge models" size="lg" />
+
+---
+
+## Results
+
+- **Nonlinear features help:** degree-2 polynomial features raised test R² from **0.63 to 0.78** and cut test error (RMSE) by **24%**, from 9.80 to 7.46 MPa.
+- **Regularization helps:** 5-fold cross-validation, run on the training folds only, picked **degree 3 + Ridge (λ = 0.001)**. On the held-out test set it scored **R² = 0.81, RMSE = 7.09 MPa, MAE = 4.96 MPa**.
+
+<Diagram src="/media/projects/concrete-regression/predicted-vs-actual.png" caption="Predicted vs. actual strength on the test set: linear, polynomial, and polynomial + Ridge" size="full" />
+
+Without regularization, test error shot up at degree 4 (overfitting). Too large a λ underfit, and a small λ worked best.
+
+<Diagram src="/media/projects/concrete-regression/over-underfitting.png" caption="Error vs. polynomial degree (left) and vs. regularization strength λ (right)" size="full" />
+
+---
+
+## What drives strength
+
+In the linear model, **cement** has the largest effect and **water** is the only negative one. In the nonlinear model, **curing age** dominates, because concrete gains strength quickly in the first weeks and then levels off.
+
+<Diagram src="/media/projects/concrete-regression/feature-importance.png" caption="Standardized linear coefficients (left) and permutation importance for the best model (right)" size="full" />
+
+---
+
+## Limitations
+
+The models were trained on one dataset of about 1,000 lab mixes and evaluated on a single test split. Predictions like these can guide mix design, but they don't replace lab testing or engineering certification.
