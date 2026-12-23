@@ -15,6 +15,7 @@ export function ProjectCard({
     onClick: () => void;
 }) {
     return (
+        <div onClick={onClick} className="group cursor-target cursor-pointer">
             <div className="relative bg-white shadow-2xl shadow-black/5 border border-muted rounded-xl w-full aspect-video overflow-hidden">
                 {project.IMAGE ? (
                     typeof project.IMAGE === "string" && (project.IMAGE.endsWith(".mp4") || project.IMAGE.endsWith(".webm")) ? (
