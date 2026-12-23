@@ -14,12 +14,12 @@ I designed the paddle and its mounts in CAD, 3D printed the parts, and assembled
 
 <DiagramPair
   leftSrc="/media/projects/haptic-paddle/paddle.png"
-  leftCaption="Paddle handle in CAD" size = "sm"
+  leftCaption="Paddle handle in CAD"
   rightSrc="/media/projects/haptic-paddle/comp.jpeg"
   rightCaption="3D-printed components"
 />
 
-<Diagram src="/media/projects/haptic-paddle/haptic-paddle-print.jpeg" caption="Assembled paddle with its electronics" size="md" />
+<Diagram src="/media/projects/haptic-paddle/haptic-paddle-print.jpeg" caption="Assembled paddle with its electronics" size="sm" />
 
 ---
 
@@ -31,11 +31,13 @@ I programmed **Raspberry Pi Pico** and **STM32** microcontrollers in C and Circu
 - **PWM** motor actuation
 - Current sensing for real-time electromechanical control
 
-<Diagram src="/media/projects/haptic-paddle/hpp.jpeg" caption="Writing and testing the firmware with the best pawrtner" size="md" />
+<Diagram src="/media/projects/haptic-paddle/hpp.jpeg" caption="Writing and testing the firmware with the best pawrtner" size="sm" />
 
 ---
 
 ## Rendering touch
+
+I wrote Python graphics to visualize paddle position and force in real time, then designed force–displacement profiles that make the paddle feel like **bumps, detents, and toggle switches**.
 
 <DiagramPair
   leftSrc="/media/projects/haptic-paddle/detent_curve.png"
@@ -43,6 +45,3 @@ I programmed **Raspberry Pi Pico** and **STM32** microcontrollers in C and Circu
   rightSrc="/media/projects/haptic-paddle/force-sensor.png"
   rightCaption="Measured load-cell force: raw vs. IIR-filtered, with FFT"
 />
-
-
-I wrote Python graphics to visualize paddle position and force in real time, then designed force–displacement profiles that make the paddle feel like **bumps, detents, and toggle switches**.

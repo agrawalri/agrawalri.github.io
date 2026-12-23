@@ -160,14 +160,14 @@ const mdxComponents = {
             </div>
         );
     },
-    /** Two diagrams side by side.
+        /** Two diagrams side by side.
      *  <DiagramPair leftSrc="..." leftCaption="..." rightSrc="..." rightCaption="..." leftWeight="60%" /> */
     DiagramPair: ({
         leftSrc,
         leftCaption,
         rightSrc,
         rightCaption,
-        leftWeight = "60%",
+        leftWeight = "50%",
     }: {
         leftSrc: string;
         leftCaption?: string;
@@ -178,7 +178,7 @@ const mdxComponents = {
         <div className="my-8 flex flex-col md:flex-row gap-6 items-start">
             <div style={{ flex: `1 1 ${leftWeight}`, minWidth: 0 }}>
                 {/* eslint-disable-next-line @next/next/no-img-element */}
-                <img src={leftSrc} alt={leftCaption ?? ""} className="w-full rounded-xl border border-muted shadow-lg" />
+                <img src={leftSrc} alt={leftCaption ?? ""} className="w-full aspect-[4/3] object-contain bg-white rounded-xl border border-muted shadow-lg" />
                 {leftCaption && (
                     <p className="mt-2 text-center text-xs text-muted-foreground/60 tracking-wide">
                         {leftCaption}
@@ -187,7 +187,7 @@ const mdxComponents = {
             </div>
             <div style={{ flex: `1 1 ${(100 - parseInt(leftWeight)).toString()}%`, minWidth: 0 }}>
                 {/* eslint-disable-next-line @next/next/no-img-element */}
-                <img src={rightSrc} alt={rightCaption ?? ""} className="w-full rounded-xl border border-muted shadow-lg" />
+                <img src={rightSrc} alt={rightCaption ?? ""} className="w-full aspect-[4/3] object-contain bg-white rounded-xl border border-muted shadow-lg" />
                 {rightCaption && (
                     <p className="mt-2 text-center text-xs text-muted-foreground/60 tracking-wide">
                         {rightCaption}
@@ -278,20 +278,20 @@ export default async function ProjectDetail({
                             ))}
                         </div>
 
-                        <div className="relative aspect-video w-full rounded-xl overflow-hidden border border-muted bg-muted/20 shadow-xl h-fit self-start">
+                                                <div className="relative aspect-video w-full rounded-xl overflow-hidden border border-muted bg-white shadow-xl h-fit self-start">
                             {typeof project.IMAGE === "string" &&
                             (project.IMAGE.endsWith(".mp4") || project.IMAGE.endsWith(".webm")) ? (
                                 <video
                                     src={project.IMAGE}
                                     autoPlay loop muted playsInline
-                                    className="w-full h-full object-cover"
+                                    className="w-full h-full object-contain"
                                 />
                             ) : (
                                 <Image
                                     src={project.IMAGE as any}
                                     alt={projectName}
                                     fill
-                                    className="object-cover"
+                                    className="object-contain"
                                     priority
                                 />
                             )}
