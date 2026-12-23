@@ -238,7 +238,7 @@ export const DATA = {
                 "Built for ME 433 (Advanced Mechatronics) at Northwestern, this motorized haptic paddle integrates an RC servo, a DRV8833 H-bridge motor driver, a load cell, and an AS5600 magnetic encoder to deliver programmable force feedback. I programmed Raspberry Pi Pico and STM32 microcontrollers in C and CircuitPython, handling sensor interfacing, I²C/SPI communication, PWM motor actuation, and current sensing for real-time control. I also wrote Python graphics to visualize paddle position and force, and designed force–displacement profiles that simulate bumps, detents, and toggle switches.",
             ],
             TECH_STACK: ["Embedded Systems", "STM32", "Raspberry Pi Pico", "C", "CircuitPython", "Haptics", "I2C/SPI"],
-            IMAGE: "/media/projects/gear-transmission/gear-vid.mp4",
+            IMAGE: "/media/projects/haptic-paddle/haptic-paddle.jpeg",
         },
         "Expanding Heart Conduit": {
             SLUG: "heart-conduit",
@@ -249,7 +249,7 @@ export const DATA = {
                 "For my senior design project at UIUC, our team designed a balloon-expandable, bidirectionally growing right ventricle–pulmonary artery (RV–PA) conduit for children with congenital heart disease. Today's conduits don't grow with the patient, which leads to repeat surgeries. I modeled and optimized expanding stent geometries in Abaqus, evaluating structural performance under cardiac loading, and assessed candidate biomaterials for fatigue resistance, elastic recovery, manufacturability, and biocompatibility.",
             ],
             TECH_STACK: ["Medical Devices", "Abaqus", "FEA", "Biomaterials", "Pediatric Cardiology"],
-            IMAGE: "/media/projects/haptic-paddle/haptic-paddle.jpeg",
+            IMAGE: "/media/projects/heart-conduit/fea-conduit.mp4",
         },
         "GoBabyGo Adaptive Ride-On Vehicles": {
             SLUG: "gobabygo",
