@@ -238,7 +238,7 @@ export const DATA = {
                 "Built for ME 433 (Advanced Mechatronics) at Northwestern, this motorized haptic paddle integrates an RC servo, a DRV8833 H-bridge motor driver, a load cell, and an AS5600 magnetic encoder to deliver programmable force feedback. I programmed Raspberry Pi Pico and STM32 microcontrollers in C and CircuitPython, handling sensor interfacing, I²C/SPI communication, PWM motor actuation, and current sensing for real-time control. I also wrote Python graphics to visualize paddle position and force, and designed force–displacement profiles that simulate bumps, detents, and toggle switches.",
             ],
             TECH_STACK: ["Embedded Systems", "STM32", "Raspberry Pi Pico", "C", "CircuitPython", "Haptics", "I2C/SPI"],
-            IMAGE: "/media/projects/haptic-paddle/gear-vid.mp4",
+            IMAGE: "/media/projects/gear-transmission/gear-vid.mp4",
         },
         "Expanding Heart Conduit": {
             SLUG: "heart-conduit",
