@@ -15,8 +15,7 @@ export function ProjectCard({
     onClick: () => void;
 }) {
     return (
-        <div onClick={onClick} className="group cursor-target cursor-pointer">
-            <div className="relative bg-muted/20 shadow-2xl shadow-black/5 border border-muted rounded-xl w-full aspect-video overflow-hidden">
+            <div className="relative bg-white shadow-2xl shadow-black/5 border border-muted rounded-xl w-full aspect-video overflow-hidden">
                 {project.IMAGE ? (
                     typeof project.IMAGE === "string" && (project.IMAGE.endsWith(".mp4") || project.IMAGE.endsWith(".webm")) ? (
                         <video
@@ -25,10 +24,10 @@ export function ProjectCard({
                             loop
                             muted
                             playsInline
-                            className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
+                            className="w-full h-full object-contain transition-transform duration-500 group-hover:scale-105"
                         />
                     ) : (
-                        <Image src={project.IMAGE as any} alt={title} fill className="object-cover transition-transform duration-500 group-hover:scale-105" />
+                        <Image src={project.IMAGE as any} alt={title} fill className="object-contain transition-transform duration-500 group-hover:scale-105" />
                     )
                 ) : (
                     <div className="flex justify-center items-center h-full text-muted-foreground text-xs">[Preview]</div>

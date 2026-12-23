@@ -196,6 +196,31 @@ const mdxComponents = {
             </div>
         </div>
     ),
+
+    /** Three diagrams in one row (stacks on phones).
+     *  <DiagramTriple src1="..." caption1="..." src2="..." caption2="..." src3="..." caption3="..." /> */
+    DiagramTriple: ({
+        src1, caption1, src2, caption2, src3, caption3,
+    }: {
+        src1: string; caption1?: string;
+        src2: string; caption2?: string;
+        src3: string; caption3?: string;
+    }) => (
+        <div className="my-8 grid grid-cols-1 md:grid-cols-3 gap-6 items-start">
+            {[[src1, caption1], [src2, caption2], [src3, caption3]].map(([src, caption], i) => (
+                <div key={i} style={{ minWidth: 0 }}>
+                    {/* eslint-disable-next-line @next/next/no-img-element */}
+                    <img src={src} alt={caption ?? ""} className="w-full aspect-[3/4] object-contain bg-white rounded-xl border border-muted shadow-lg" />
+                    {caption && (
+                        <p className="mt-2 text-center text-xs text-muted-foreground/60 tracking-wide">
+                            {caption}
+                        </p>
+                    )}
+                </div>
+            ))}
+        </div>
+    ),
+
     /** Two videos side by side with optional captions.
      *  <VideoPair leftSrc="..." leftCaption="..." rightSrc="..." rightCaption="..." /> */
     VideoPair: ({
