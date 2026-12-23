@@ -1,15 +1,25 @@
-{/* Add media: put files in public/media/projects/haptic-paddle/ and uncomment a block below. See README.md. */}
+{/* Add media: put files in public/media/projects/haptic-paddle/ and add a block below. See README.md. */}
 
 ## System
 
 A motorized haptic paddle that pushes back on your hand with programmable force. It combines an **RC servo**, a **DRV8833 H-bridge** motor driver, a **load cell** for force sensing, and an **AS5600 magnetic encoder** for position.
 
+<Diagram src="/media/projects/haptic-paddle/haptic.png" caption="CAD assembly of the paddle mechanism" size="lg" />
+
+---
+
+## Design & fabrication
+
+I designed the paddle and its mounts in CAD, 3D printed the parts, and assembled them with the servo and electronics.
+
 <DiagramPair
-  leftSrc="/media/projects/haptic-paddle/haptic-paddle.jpeg"
-  leftCaption="Haptic paddle design"
-  rightSrc="/media/projects/haptic-paddle/haptic-paddle-print.jpeg"
-  rightCaption="Built paddle with its electronics"
+  leftSrc="/media/projects/haptic-paddle/paddle.png"
+  leftCaption="Paddle handle in CAD"
+  rightSrc="/media/projects/haptic-paddle/comp.jpeg"
+  rightCaption="3D-printed components"
 />
+
+<Diagram src="/media/projects/haptic-paddle/haptic-paddle-print.jpeg" caption="Assembled paddle with its electronics" size="md" />
 
 ---
 
@@ -20,6 +30,13 @@ I programmed **Raspberry Pi Pico** and **STM32** microcontrollers in C and Circu
 - Sensor interfacing over **I²C and SPI**
 - **PWM** motor actuation
 - Current sensing for real-time electromechanical control
+
+<DiagramPair
+  leftSrc="/media/projects/haptic-paddle/hp.jpeg"
+  leftCaption="Raspberry Pi Pico circuit on the breadboard"
+  rightSrc="/media/projects/haptic-paddle/hpp.jpeg"
+  rightCaption="Writing and testing the firmware"
+/>
 
 ---
 
