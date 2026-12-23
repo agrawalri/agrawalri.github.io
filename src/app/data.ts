@@ -249,7 +249,7 @@ export const DATA = {
                 "For my senior design project at UIUC, our team designed a balloon-expandable, bidirectionally growing right ventricle–pulmonary artery (RV–PA) conduit for children with congenital heart disease. Today's conduits don't grow with the patient, which leads to repeat surgeries. I modeled and optimized expanding stent geometries in Abaqus, evaluating structural performance under cardiac loading, and assessed candidate biomaterials for fatigue resistance, elastic recovery, manufacturability, and biocompatibility.",
             ],
             TECH_STACK: ["Medical Devices", "Abaqus", "FEA", "Biomaterials", "Pediatric Cardiology"],
-            IMAGE: "/media/projects/heart-conduit/conduit-prototype.png",
+            IMAGE: "/media/projects/haptic-paddle/haptic-paddle.jpeg",
         },
         "GoBabyGo Adaptive Ride-On Vehicles": {
             SLUG: "gobabygo",
@@ -282,7 +282,7 @@ export const DATA = {
                 "I designed and manufactured the forward gear train of a transmission model for controlled speed and torque output. The design achieved a 2:1 forward gear ratio, a target speed of 0.5 ft/s, and an output speed of 28.65 RPM, and I optimized it to lift the load in 12 seconds and lower it in 14 seconds. I also assembled all parts onto the base, mapping out key locations.",
             ],
             TECH_STACK: ["Machine Design", "Gears", "Manufacturing"],
-            IMAGE: "/media/projects/gear-transmission/gear1.jpeg",
+            IMAGE: "/media/projects/gear-transmission/gear-vid.mp4",
         },
         "Barbie Claw Machine — Women in STEM": {
             SLUG: "barbie-claw",
