@@ -40,11 +40,13 @@ export const metadata: Metadata = {
         siteName: "Riya Agrawal",
         type: "website",
         locale: "en_US",
+        images: [{ url: "/og-image.png", width: 1200, height: 630, alt: "Riya Agrawal | Mechanical Engineer" }],
     },
     twitter: {
         card: "summary_large_image",
         title: TITLE,
         description: DESCRIPTION,
+        images: ["/og-image.png"],
     },
     robots: {
         index: true,
